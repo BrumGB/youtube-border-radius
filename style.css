@@ -1,0 +1,130 @@
+:root {
+  --youtube-extension-border-radius: 0;
+}
+
+/** Overwrite the border radius of the following elements */
+#ytd-player.ytd-watch-flexy,
+ytd-reel-video-renderer .player-container.ytd-reel-video-renderer,
+ytd-thumbnail a.ytd-thumbnail,
+ytd-thumbnail[size=large] a.ytd-thumbnail,
+ytd-thumbnail[size=large]::before,
+ytd-thumbnail[size=medium] a.ytd-thumbnail,
+ytd-thumbnail[size=medium]::before,
+ytd-thumbnail[size=small] a.ytd-thumbnail,
+ytd-thumbnail[size=small]::before,
+#error-screen.ytd-shorts,
+#player.skeleton.shorts #player-api, #player.skeleton.shorts #player-placeholder
+ytd-thumbnail:before,
+#player.skeleton.flexy #player-api.round,
+.yt-thumbnail-view-model, 
+.yt-thumbnail-view-model--cinematic, 
+.yt-thumbnail-view-model--aspect-ratio-16-by-9, 
+.yt-thumbnail-view-model--aspect-ratio-2-by-3, 
+.yt-thumbnail-view-model--shorts-aspect-ratio-9-by-16, 
+.yt-thumbnail-view-model--aspect-ratio-1-by-1, 
+.yt-thumbnail-view-model--small, 
+.yt-thumbnail-view-model--medium, 
+.yt-thumbnail-view-model--large, 
+.yt-thumbnail-view-model__image, 
+.yt-thumbnail-view-model__blurred-image,
+.collections-stack-wiz__collection-stack2,
+.collections-stack-wiz__collection-stack2--small,
+.collections-stack-wiz__collection-stack2--medium,
+.collections-stack-wiz__collection-stack2--large,
+.collections-stack-wiz__collection-stack1,
+.collections-stack-wiz__collection-stack1--small,
+.collections-stack-wiz__collection-stack1--medium,
+.collections-stack-wiz__collection-stack1--large,
+.shortsLockupViewModelHostThumbnailContainerRounded,
+.reel-video-in-sequence-thumbnail.ytd-shorts,
+.metadata-container.ytd-reel-player-overlay-renderer
+.ytd-reel-video-renderer[is-persistent-panel-active] .player-container.ytd-reel-video-renderer,
+.shortsLockupViewModelHostThumbnailContainerRounded,
+#card.ytd-miniplayer,
+.ytp-autonav-endscreen-upnext-thumbnail,
+.ytp-tooltip-text-wrapper,
+.ytp-tooltip.ytp-preview:not(.ytp-text-detail), .ytp-tooltip-bg,
+.metadata-container.ytd-reel-player-overlay-renderer,
+#home-page-skeleton .rich-thumbnail,
+ytd-thumbnail[size=large] a.ytd-thumbnail,
+ytd-thumbnail[size=large]::before,
+.shortsLockupViewModelHostThumbnailParentContainerRounded,
+.ytThumbnailViewModelMedium {
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+.yt-spec-touch-feedback-shape--thumbnail-size-small .yt-spec-touch-feedback-shape__stroke,
+.yt-spec-touch-feedback-shape--thumbnail-size-small .yt-spec-touch-feedback-shape__fill,
+.yt-spec-touch-feedback-shape--thumbnail-size-small .yt-spec-touch-feedback-shape__hover-effect,
+.yt-spec-touch-feedback-shape--thumbnail-size-medium,
+.yt-spec-touch-feedback-shape--thumbnail-size-medium .yt-spec-touch-feedback-shape__stroke,
+.yt-spec-touch-feedback-shape--thumbnail-size-medium .yt-spec-touch-feedback-shape__fill,
+.yt-spec-touch-feedback-shape--thumbnail-size-medium .yt-spec-touch-feedback-shape__hover-effect {
+    border-radius: 8px
+}
+
+/** New Youtube Player June 24 */
+#ytd-player.ytd-watch-grid,
+#error-screen.ytd-watch-grid,
+#secondary-inner.ytd-watch-grid,
+#dismissed.ytd-rich-grid-media,
+ytd-playlist-thumbnail a.ytd-playlist-thumbnail,
+ytd-playlist-thumbnail:before
+{
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+/** Recommended videos - 12 thumbnail grid */
+.ytp-videowall-still-round-large .ytp-videowall-still-image,
+.ytp-videowall-still-round-medium .ytp-videowall-still-image,
+.ytp-videowall-still-round-large .ytp-videowall-still-image {
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+/** Video overlay */
+.ytp-ce-video.ytp-ce-large-round,.ytp-ce-playlist.ytp-ce-large-round,.ytp-ce-large-round .ytp-ce-expanding-overlay-background,
+.ytp-ce-video.ytp-ce-medium-round,.ytp-ce-playlist.ytp-ce-medium-round,.ytp-ce-medium-round .ytp-ce-expanding-overlay-background,
+.ytp-ce-video.ytp-ce-small-round,.ytp-ce-playlist.ytp-ce-small-round,.ytp-ce-small-round .ytp-ce-expanding-overlay-background {
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+/** End screen videos */
+.ytp-autonav-cancelled-mini-mode .ytp-autonav-endscreen-upnext-thumbnail,
+.countdown-running .ytp-autonav-endscreen-small-mode .ytp-autonav-endscreen-upnext-thumbnail {
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+/** Shorts thumbnails on homepage */
+.ShortsLockupViewModelHostThumbnailContainerRounded,
+#media-container.ytd-video-preview,
+.ytp-player-minimized .html5-main-video, 
+.ytp-player-minimized .ytp-miniplayer-scrim, 
+.ytp-player-minimized.html5-video-player:not(.ytp-modern-miniplayer),
+.rich-thumbnail.ytd-ghost-grid-renderer,
+#thumbnail-container.ytd-promoted-sparkles-web-renderer,
+.YtwCompactLandscapeNoButtonLayoutViewModelHostImageHoverOverlayContainer {
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+.miniplayer.ytd-miniplayer,
+ytd-miniplayer, 
+#modern-card.ytd-miniplayer,
+#player.ytd-channel-video-player-renderer,
+.ytp-player-minimized .html5-main-video, 
+.ytp-player-minimized .ytp-miniplayer-scrim, 
+.ytp-player-minimized.html5-video-player:not(.ytp-modern-miniplayer) {
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+.yt-mini-game-card-view-model--change-layout-with-cta .yt-mini-game-card-view-model__cinematic-background-wrapper,
+.yt-mini-game-card-view-model--portrait-card .yt-mini-game-card-view-model__thumbnail-wrapper,
+.yt-mini-game-card-view-model__card-action-button .yt-spec-button-shape-next--size-m,
+ytd-playlist-panel-renderer[modern-panels]:not([within-miniplayer]) #container.ytd-playlist-panel-renderer{
+  border-radius: var(--youtube-extension-border-radius) !important;
+}
+
+.ytThumbnailViewModelSmall,
+.ytThumbnailViewModelMedium,
+.ytThumbnailViewModelLarge{
+    border-radius: var(--youtube-extension-border-radius) !important;
+}
